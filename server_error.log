@@ -1,0 +1,10 @@
+file:///D:/my_fsd/RoomGi/test/Roomgi%20Super%20Master%20Dashboard/server/routes/userRoutes.js:2
+import { getAllUsers, blockUser, createUser, unblockUser, suspendUser, unsuspendUser, getPropertyOwners } from '../controllers/userController.js';
+                                                                                      ^^^^^^^^^^^^^^^^^
+SyntaxError: The requested module '../controllers/userController.js' does not provide an export named 'getPropertyOwners'
+    at #_instantiate (node:internal/modules/esm/module_job:254:21)
+    at async ModuleJob.run (node:internal/modules/esm/module_job:363:5)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:669:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.5.0
